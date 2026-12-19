@@ -1,0 +1,15 @@
+
+INTERN CIRCLE - TASK 1
+Python Fundamentals
+Testing Report
+
+1. Addition: 10 + 20 = 30.0 - PASS
+2. Subtraction: 20 - 10 = 10.0 - PASS
+3. Multiplication: 5 * 4 = 20.0 - PASS
+4. Division: 20 / 5 = 4.0 - PASS
+5. KM to Miles: 10 km = 6.21 miles - PASS
+6. Celsius to Fahrenheit: 0 C = 32 F - PASS
+7. Invalid menu choice: Error message - PASS
+8. Division by zero: Error message - PASS
+
+All test cases are expected to pass.
